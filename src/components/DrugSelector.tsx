@@ -76,7 +76,7 @@ export function DrugSelector({ value, onChange, filterCategory, isOralRoute, lab
             {isFentanyl && (
                 <div className="flex items-center text-sm text-orange-600 font-bold mt-1 min-h-[44px]">
                     <AlertCircle className="w-5 h-5 mr-1" />
-                    単位は「mcg」・「mg」に注意してください。(注:100mcg=0.1mg)
+                    単位は「mg」です。
                 </div>
             )}
         </div>

@@ -262,7 +262,7 @@ export default function Home() {
               </div>
 
               <div>
-                <label className="text-xs font-bold text-gray-700 block mb-1">目標流量 (投与方法)</label>
+                <label className="text-xs font-bold text-gray-700 block mb-1">投与方法 (流量)</label>
                 <div className="flex rounded-md bg-gray-100 p-1">
                   <button
                     onClick={() => setTargetFlowMode('SC')}

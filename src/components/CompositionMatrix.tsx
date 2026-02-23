@@ -31,7 +31,7 @@ export function CompositionMatrix({ matrix, targetDrugId, totalVolume }: Props) 
                     <table className="w-full text-center border-collapse">
                         <thead>
                             <tr>
-                                <th className="p-2 text-xs text-muted-foreground w-1/5 border-b border-r bg-gray-50">
+                                <th className="p-2 text-xs text-muted-foreground w-1/5 border-b border-r bg-gray-50 sticky left-0 z-10 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.1)]">
                                     流量 \ 薬剤
                                 </th>
                                 {matrix.drugVolumes.map(vol => (
@@ -47,7 +47,7 @@ export function CompositionMatrix({ matrix, targetDrugId, totalVolume }: Props) 
                         <tbody>
                             {matrix.flowRates.map(flowRate => (
                                 <tr key={flowRate}>
-                                    <td className="p-2 border-r border-b text-sm font-bold bg-gray-50 whitespace-nowrap">
+                                    <td className="p-2 border-r border-b text-sm font-bold bg-gray-50 whitespace-nowrap sticky left-0 z-10 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.1)]">
                                         {flowRate.toFixed(2)}
                                         <span className="text-[10px] text-gray-500 font-normal ml-1 space-y-1 block leading-tight">mL/hr</span>
                                     </td>

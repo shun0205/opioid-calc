@@ -2,7 +2,7 @@ import { AlertTriangle } from 'lucide-react';
 
 export function Disclaimer() {
     return (
-        <div className="fixed bottom-0 left-0 right-0 bg-yellow-50 border-t border-yellow-200 p-3 z-50 safe-area-bottom">
+        <div className="bg-yellow-50 border-t border-b border-yellow-200 p-4 my-6">
             <div className="max-w-md mx-auto flex items-start text-xs text-yellow-800">
                 <AlertTriangle className="w-4 h-4 mr-2 flex-shrink-0 mt-0.5 text-yellow-600" />
                 <p>
